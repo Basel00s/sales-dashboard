@@ -1,0 +1,62 @@
+[
+ {
+  "id": 1,
+  "name": "Nexora Cairo",
+  "country": "Egypt",
+  "region": "MEA"
+ },
+ {
+  "id": 2,
+  "name": "Nexora Dubai",
+  "country": "UAE",
+  "region": "MEA"
+ },
+ {
+  "id": 3,
+  "name": "Nexora London",
+  "country": "United Kingdom",
+  "region": "EMEA"
+ },
+ {
+  "id": 4,
+  "name": "Nexora Berlin",
+  "country": "Germany",
+  "region": "EMEA"
+ },
+ {
+  "id": 5,
+  "name": "Nexora Paris",
+  "country": "France",
+  "region": "EMEA"
+ },
+ {
+  "id": 6,
+  "name": "Nexora New York",
+  "country": "USA",
+  "region": "Americas"
+ },
+ {
+  "id": 7,
+  "name": "Nexora Toronto",
+  "country": "Canada",
+  "region": "Americas"
+ },
+ {
+  "id": 8,
+  "name": "Nexora Sao Paulo",
+  "country": "Brazil",
+  "region": "Americas"
+ },
+ {
+  "id": 9,
+  "name": "Nexora Singapore",
+  "country": "Singapore",
+  "region": "APAC"
+ },
+ {
+  "id": 10,
+  "name": "Nexora Tokyo",
+  "country": "Japan",
+  "region": "APAC"
+ }
+]
