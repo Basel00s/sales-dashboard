@@ -1,0 +1,1442 @@
+[
+ {
+  "id": 1,
+  "branch_id": 1,
+  "month": "2024-01",
+  "target": 195500.0
+ },
+ {
+  "id": 2,
+  "branch_id": 1,
+  "month": "2024-02",
+  "target": 223600.0
+ },
+ {
+  "id": 3,
+  "branch_id": 1,
+  "month": "2024-03",
+  "target": 262200.0
+ },
+ {
+  "id": 4,
+  "branch_id": 1,
+  "month": "2024-04",
+  "target": 277400.0
+ },
+ {
+  "id": 5,
+  "branch_id": 1,
+  "month": "2024-05",
+  "target": 318900.0
+ },
+ {
+  "id": 6,
+  "branch_id": 1,
+  "month": "2024-06",
+  "target": 340900.0
+ },
+ {
+  "id": 7,
+  "branch_id": 1,
+  "month": "2024-07",
+  "target": 276000.0
+ },
+ {
+  "id": 8,
+  "branch_id": 1,
+  "month": "2024-08",
+  "target": 261800.0
+ },
+ {
+  "id": 9,
+  "branch_id": 1,
+  "month": "2024-09",
+  "target": 297100.0
+ },
+ {
+  "id": 10,
+  "branch_id": 1,
+  "month": "2024-10",
+  "target": 243800.0
+ },
+ {
+  "id": 11,
+  "branch_id": 1,
+  "month": "2024-11",
+  "target": 317400.0
+ },
+ {
+  "id": 12,
+  "branch_id": 1,
+  "month": "2024-12",
+  "target": 263700.0
+ },
+ {
+  "id": 13,
+  "branch_id": 1,
+  "month": "2025-01",
+  "target": 244900.0
+ },
+ {
+  "id": 14,
+  "branch_id": 1,
+  "month": "2025-02",
+  "target": 254900.0
+ },
+ {
+  "id": 15,
+  "branch_id": 1,
+  "month": "2025-03",
+  "target": 287900.0
+ },
+ {
+  "id": 16,
+  "branch_id": 1,
+  "month": "2025-04",
+  "target": 320400.0
+ },
+ {
+  "id": 17,
+  "branch_id": 1,
+  "month": "2025-05",
+  "target": 392000.0
+ },
+ {
+  "id": 18,
+  "branch_id": 1,
+  "month": "2025-06",
+  "target": 349000.0
+ },
+ {
+  "id": 19,
+  "branch_id": 1,
+  "month": "2025-07",
+  "target": 373400.0
+ },
+ {
+  "id": 20,
+  "branch_id": 1,
+  "month": "2025-08",
+  "target": 389700.0
+ },
+ {
+  "id": 21,
+  "branch_id": 1,
+  "month": "2025-09",
+  "target": 341600.0
+ },
+ {
+  "id": 22,
+  "branch_id": 1,
+  "month": "2025-10",
+  "target": 312400.0
+ },
+ {
+  "id": 23,
+  "branch_id": 1,
+  "month": "2025-11",
+  "target": 315200.0
+ },
+ {
+  "id": 24,
+  "branch_id": 1,
+  "month": "2025-12",
+  "target": 357300.0
+ },
+ {
+  "id": 25,
+  "branch_id": 2,
+  "month": "2024-01",
+  "target": 223700.0
+ },
+ {
+  "id": 26,
+  "branch_id": 2,
+  "month": "2024-02",
+  "target": 228300.0
+ },
+ {
+  "id": 27,
+  "branch_id": 2,
+  "month": "2024-03",
+  "target": 360400.0
+ },
+ {
+  "id": 28,
+  "branch_id": 2,
+  "month": "2024-04",
+  "target": 345400.0
+ },
+ {
+  "id": 29,
+  "branch_id": 2,
+  "month": "2024-05",
+  "target": 413200.0
+ },
+ {
+  "id": 30,
+  "branch_id": 2,
+  "month": "2024-06",
+  "target": 380200.0
+ },
+ {
+  "id": 31,
+  "branch_id": 2,
+  "month": "2024-07",
+  "target": 373400.0
+ },
+ {
+  "id": 32,
+  "branch_id": 2,
+  "month": "2024-08",
+  "target": 394700.0
+ },
+ {
+  "id": 33,
+  "branch_id": 2,
+  "month": "2024-09",
+  "target": 325500.0
+ },
+ {
+  "id": 34,
+  "branch_id": 2,
+  "month": "2024-10",
+  "target": 316000.0
+ },
+ {
+  "id": 35,
+  "branch_id": 2,
+  "month": "2024-11",
+  "target": 439300.0
+ },
+ {
+  "id": 36,
+  "branch_id": 2,
+  "month": "2024-12",
+  "target": 415500.0
+ },
+ {
+  "id": 37,
+  "branch_id": 2,
+  "month": "2025-01",
+  "target": 296000.0
+ },
+ {
+  "id": 38,
+  "branch_id": 2,
+  "month": "2025-02",
+  "target": 350500.0
+ },
+ {
+  "id": 39,
+  "branch_id": 2,
+  "month": "2025-03",
+  "target": 344000.0
+ },
+ {
+  "id": 40,
+  "branch_id": 2,
+  "month": "2025-04",
+  "target": 416200.0
+ },
+ {
+  "id": 41,
+  "branch_id": 2,
+  "month": "2025-05",
+  "target": 488900.0
+ },
+ {
+  "id": 42,
+  "branch_id": 2,
+  "month": "2025-06",
+  "target": 528000.0
+ },
+ {
+  "id": 43,
+  "branch_id": 2,
+  "month": "2025-07",
+  "target": 540100.0
+ },
+ {
+  "id": 44,
+  "branch_id": 2,
+  "month": "2025-08",
+  "target": 433500.0
+ },
+ {
+  "id": 45,
+  "branch_id": 2,
+  "month": "2025-09",
+  "target": 409100.0
+ },
+ {
+  "id": 46,
+  "branch_id": 2,
+  "month": "2025-10",
+  "target": 370300.0
+ },
+ {
+  "id": 47,
+  "branch_id": 2,
+  "month": "2025-11",
+  "target": 514700.0
+ },
+ {
+  "id": 48,
+  "branch_id": 2,
+  "month": "2025-12",
+  "target": 426100.0
+ },
+ {
+  "id": 49,
+  "branch_id": 3,
+  "month": "2024-01",
+  "target": 264900.0
+ },
+ {
+  "id": 50,
+  "branch_id": 3,
+  "month": "2024-02",
+  "target": 284900.0
+ },
+ {
+  "id": 51,
+  "branch_id": 3,
+  "month": "2024-03",
+  "target": 349800.0
+ },
+ {
+  "id": 52,
+  "branch_id": 3,
+  "month": "2024-04",
+  "target": 444000.0
+ },
+ {
+  "id": 53,
+  "branch_id": 3,
+  "month": "2024-05",
+  "target": 485800.0
+ },
+ {
+  "id": 54,
+  "branch_id": 3,
+  "month": "2024-06",
+  "target": 435100.0
+ },
+ {
+  "id": 55,
+  "branch_id": 3,
+  "month": "2024-07",
+  "target": 480200.0
+ },
+ {
+  "id": 56,
+  "branch_id": 3,
+  "month": "2024-08",
+  "target": 433100.0
+ },
+ {
+  "id": 57,
+  "branch_id": 3,
+  "month": "2024-09",
+  "target": 385000.0
+ },
+ {
+  "id": 58,
+  "branch_id": 3,
+  "month": "2024-10",
+  "target": 378800.0
+ },
+ {
+  "id": 59,
+  "branch_id": 3,
+  "month": "2024-11",
+  "target": 423600.0
+ },
+ {
+  "id": 60,
+  "branch_id": 3,
+  "month": "2024-12",
+  "target": 426800.0
+ },
+ {
+  "id": 61,
+  "branch_id": 3,
+  "month": "2025-01",
+  "target": 297600.0
+ },
+ {
+  "id": 62,
+  "branch_id": 3,
+  "month": "2025-02",
+  "target": 360100.0
+ },
+ {
+  "id": 63,
+  "branch_id": 3,
+  "month": "2025-03",
+  "target": 411800.0
+ },
+ {
+  "id": 64,
+  "branch_id": 3,
+  "month": "2025-04",
+  "target": 469900.0
+ },
+ {
+  "id": 65,
+  "branch_id": 3,
+  "month": "2025-05",
+  "target": 537300.0
+ },
+ {
+  "id": 66,
+  "branch_id": 3,
+  "month": "2025-06",
+  "target": 626900.0
+ },
+ {
+  "id": 67,
+  "branch_id": 3,
+  "month": "2025-07",
+  "target": 607300.0
+ },
+ {
+  "id": 68,
+  "branch_id": 3,
+  "month": "2025-08",
+  "target": 471600.0
+ },
+ {
+  "id": 69,
+  "branch_id": 3,
+  "month": "2025-09",
+  "target": 504200.0
+ },
+ {
+  "id": 70,
+  "branch_id": 3,
+  "month": "2025-10",
+  "target": 422900.0
+ },
+ {
+  "id": 71,
+  "branch_id": 3,
+  "month": "2025-11",
+  "target": 572800.0
+ },
+ {
+  "id": 72,
+  "branch_id": 3,
+  "month": "2025-12",
+  "target": 505100.0
+ },
+ {
+  "id": 73,
+  "branch_id": 4,
+  "month": "2024-01",
+  "target": 227500.0
+ },
+ {
+  "id": 74,
+  "branch_id": 4,
+  "month": "2024-02",
+  "target": 248900.0
+ },
+ {
+  "id": 75,
+  "branch_id": 4,
+  "month": "2024-03",
+  "target": 343400.0
+ },
+ {
+  "id": 76,
+  "branch_id": 4,
+  "month": "2024-04",
+  "target": 354400.0
+ },
+ {
+  "id": 77,
+  "branch_id": 4,
+  "month": "2024-05",
+  "target": 402100.0
+ },
+ {
+  "id": 78,
+  "branch_id": 4,
+  "month": "2024-06",
+  "target": 491600.0
+ },
+ {
+  "id": 79,
+  "branch_id": 4,
+  "month": "2024-07",
+  "target": 393500.0
+ },
+ {
+  "id": 80,
+  "branch_id": 4,
+  "month": "2024-08",
+  "target": 385000.0
+ },
+ {
+  "id": 81,
+  "branch_id": 4,
+  "month": "2024-09",
+  "target": 380900.0
+ },
+ {
+  "id": 82,
+  "branch_id": 4,
+  "month": "2024-10",
+  "target": 346000.0
+ },
+ {
+  "id": 83,
+  "branch_id": 4,
+  "month": "2024-11",
+  "target": 433400.0
+ },
+ {
+  "id": 84,
+  "branch_id": 4,
+  "month": "2024-12",
+  "target": 354100.0
+ },
+ {
+  "id": 85,
+  "branch_id": 4,
+  "month": "2025-01",
+  "target": 337700.0
+ },
+ {
+  "id": 86,
+  "branch_id": 4,
+  "month": "2025-02",
+  "target": 304500.0
+ },
+ {
+  "id": 87,
+  "branch_id": 4,
+  "month": "2025-03",
+  "target": 382800.0
+ },
+ {
+  "id": 88,
+  "branch_id": 4,
+  "month": "2025-04",
+  "target": 447100.0
+ },
+ {
+  "id": 89,
+  "branch_id": 4,
+  "month": "2025-05",
+  "target": 494900.0
+ },
+ {
+  "id": 90,
+  "branch_id": 4,
+  "month": "2025-06",
+  "target": 506400.0
+ },
+ {
+  "id": 91,
+  "branch_id": 4,
+  "month": "2025-07",
+  "target": 453600.0
+ },
+ {
+  "id": 92,
+  "branch_id": 4,
+  "month": "2025-08",
+  "target": 453800.0
+ },
+ {
+  "id": 93,
+  "branch_id": 4,
+  "month": "2025-09",
+  "target": 461400.0
+ },
+ {
+  "id": 94,
+  "branch_id": 4,
+  "month": "2025-10",
+  "target": 370800.0
+ },
+ {
+  "id": 95,
+  "branch_id": 4,
+  "month": "2025-11",
+  "target": 539300.0
+ },
+ {
+  "id": 96,
+  "branch_id": 4,
+  "month": "2025-12",
+  "target": 439800.0
+ },
+ {
+  "id": 97,
+  "branch_id": 5,
+  "month": "2024-01",
+  "target": 221400.0
+ },
+ {
+  "id": 98,
+  "branch_id": 5,
+  "month": "2024-02",
+  "target": 297900.0
+ },
+ {
+  "id": 99,
+  "branch_id": 5,
+  "month": "2024-03",
+  "target": 277500.0
+ },
+ {
+  "id": 100,
+  "branch_id": 5,
+  "month": "2024-04",
+  "target": 388300.0
+ },
+ {
+  "id": 101,
+  "branch_id": 5,
+  "month": "2024-05",
+  "target": 324200.0
+ },
+ {
+  "id": 102,
+  "branch_id": 5,
+  "month": "2024-06",
+  "target": 383300.0
+ },
+ {
+  "id": 103,
+  "branch_id": 5,
+  "month": "2024-07",
+  "target": 334800.0
+ },
+ {
+  "id": 104,
+  "branch_id": 5,
+  "month": "2024-08",
+  "target": 357900.0
+ },
+ {
+  "id": 105,
+  "branch_id": 5,
+  "month": "2024-09",
+  "target": 295700.0
+ },
+ {
+  "id": 106,
+  "branch_id": 5,
+  "month": "2024-10",
+  "target": 295600.0
+ },
+ {
+  "id": 107,
+  "branch_id": 5,
+  "month": "2024-11",
+  "target": 405200.0
+ },
+ {
+  "id": 108,
+  "branch_id": 5,
+  "month": "2024-12",
+  "target": 347600.0
+ },
+ {
+  "id": 109,
+  "branch_id": 5,
+  "month": "2025-01",
+  "target": 297700.0
+ },
+ {
+  "id": 110,
+  "branch_id": 5,
+  "month": "2025-02",
+  "target": 280400.0
+ },
+ {
+  "id": 111,
+  "branch_id": 5,
+  "month": "2025-03",
+  "target": 338600.0
+ },
+ {
+  "id": 112,
+  "branch_id": 5,
+  "month": "2025-04",
+  "target": 401600.0
+ },
+ {
+  "id": 113,
+  "branch_id": 5,
+  "month": "2025-05",
+  "target": 417800.0
+ },
+ {
+  "id": 114,
+  "branch_id": 5,
+  "month": "2025-06",
+  "target": 452700.0
+ },
+ {
+  "id": 115,
+  "branch_id": 5,
+  "month": "2025-07",
+  "target": 435800.0
+ },
+ {
+  "id": 116,
+  "branch_id": 5,
+  "month": "2025-08",
+  "target": 385700.0
+ },
+ {
+  "id": 117,
+  "branch_id": 5,
+  "month": "2025-09",
+  "target": 351900.0
+ },
+ {
+  "id": 118,
+  "branch_id": 5,
+  "month": "2025-10",
+  "target": 303200.0
+ },
+ {
+  "id": 119,
+  "branch_id": 5,
+  "month": "2025-11",
+  "target": 481500.0
+ },
+ {
+  "id": 120,
+  "branch_id": 5,
+  "month": "2025-12",
+  "target": 403400.0
+ },
+ {
+  "id": 121,
+  "branch_id": 6,
+  "month": "2024-01",
+  "target": 354200.0
+ },
+ {
+  "id": 122,
+  "branch_id": 6,
+  "month": "2024-02",
+  "target": 440500.0
+ },
+ {
+  "id": 123,
+  "branch_id": 6,
+  "month": "2024-03",
+  "target": 506900.0
+ },
+ {
+  "id": 124,
+  "branch_id": 6,
+  "month": "2024-04",
+  "target": 563500.0
+ },
+ {
+  "id": 125,
+  "branch_id": 6,
+  "month": "2024-05",
+  "target": 617200.0
+ },
+ {
+  "id": 126,
+  "branch_id": 6,
+  "month": "2024-06",
+  "target": 676000.0
+ },
+ {
+  "id": 127,
+  "branch_id": 6,
+  "month": "2024-07",
+  "target": 602700.0
+ },
+ {
+  "id": 128,
+  "branch_id": 6,
+  "month": "2024-08",
+  "target": 500100.0
+ },
+ {
+  "id": 129,
+  "branch_id": 6,
+  "month": "2024-09",
+  "target": 526900.0
+ },
+ {
+  "id": 130,
+  "branch_id": 6,
+  "month": "2024-10",
+  "target": 477200.0
+ },
+ {
+  "id": 131,
+  "branch_id": 6,
+  "month": "2024-11",
+  "target": 545300.0
+ },
+ {
+  "id": 132,
+  "branch_id": 6,
+  "month": "2024-12",
+  "target": 558300.0
+ },
+ {
+  "id": 133,
+  "branch_id": 6,
+  "month": "2025-01",
+  "target": 408400.0
+ },
+ {
+  "id": 134,
+  "branch_id": 6,
+  "month": "2025-02",
+  "target": 489300.0
+ },
+ {
+  "id": 135,
+  "branch_id": 6,
+  "month": "2025-03",
+  "target": 542400.0
+ },
+ {
+  "id": 136,
+  "branch_id": 6,
+  "month": "2025-04",
+  "target": 639500.0
+ },
+ {
+  "id": 137,
+  "branch_id": 6,
+  "month": "2025-05",
+  "target": 691300.0
+ },
+ {
+  "id": 138,
+  "branch_id": 6,
+  "month": "2025-06",
+  "target": 808200.0
+ },
+ {
+  "id": 139,
+  "branch_id": 6,
+  "month": "2025-07",
+  "target": 695500.0
+ },
+ {
+  "id": 140,
+  "branch_id": 6,
+  "month": "2025-08",
+  "target": 690200.0
+ },
+ {
+  "id": 141,
+  "branch_id": 6,
+  "month": "2025-09",
+  "target": 591200.0
+ },
+ {
+  "id": 142,
+  "branch_id": 6,
+  "month": "2025-10",
+  "target": 530400.0
+ },
+ {
+  "id": 143,
+  "branch_id": 6,
+  "month": "2025-11",
+  "target": 640200.0
+ },
+ {
+  "id": 144,
+  "branch_id": 6,
+  "month": "2025-12",
+  "target": 624200.0
+ },
+ {
+  "id": 145,
+  "branch_id": 7,
+  "month": "2024-01",
+  "target": 174500.0
+ },
+ {
+  "id": 146,
+  "branch_id": 7,
+  "month": "2024-02",
+  "target": 234300.0
+ },
+ {
+  "id": 147,
+  "branch_id": 7,
+  "month": "2024-03",
+  "target": 286700.0
+ },
+ {
+  "id": 148,
+  "branch_id": 7,
+  "month": "2024-04",
+  "target": 278600.0
+ },
+ {
+  "id": 149,
+  "branch_id": 7,
+  "month": "2024-05",
+  "target": 338300.0
+ },
+ {
+  "id": 150,
+  "branch_id": 7,
+  "month": "2024-06",
+  "target": 326300.0
+ },
+ {
+  "id": 151,
+  "branch_id": 7,
+  "month": "2024-07",
+  "target": 340100.0
+ },
+ {
+  "id": 152,
+  "branch_id": 7,
+  "month": "2024-08",
+  "target": 353200.0
+ },
+ {
+  "id": 153,
+  "branch_id": 7,
+  "month": "2024-09",
+  "target": 307600.0
+ },
+ {
+  "id": 154,
+  "branch_id": 7,
+  "month": "2024-10",
+  "target": 246700.0
+ },
+ {
+  "id": 155,
+  "branch_id": 7,
+  "month": "2024-11",
+  "target": 322200.0
+ },
+ {
+  "id": 156,
+  "branch_id": 7,
+  "month": "2024-12",
+  "target": 360700.0
+ },
+ {
+  "id": 157,
+  "branch_id": 7,
+  "month": "2025-01",
+  "target": 278800.0
+ },
+ {
+  "id": 158,
+  "branch_id": 7,
+  "month": "2025-02",
+  "target": 259300.0
+ },
+ {
+  "id": 159,
+  "branch_id": 7,
+  "month": "2025-03",
+  "target": 330000.0
+ },
+ {
+  "id": 160,
+  "branch_id": 7,
+  "month": "2025-04",
+  "target": 408600.0
+ },
+ {
+  "id": 161,
+  "branch_id": 7,
+  "month": "2025-05",
+  "target": 352000.0
+ },
+ {
+  "id": 162,
+  "branch_id": 7,
+  "month": "2025-06",
+  "target": 463500.0
+ },
+ {
+  "id": 163,
+  "branch_id": 7,
+  "month": "2025-07",
+  "target": 451900.0
+ },
+ {
+  "id": 164,
+  "branch_id": 7,
+  "month": "2025-08",
+  "target": 407000.0
+ },
+ {
+  "id": 165,
+  "branch_id": 7,
+  "month": "2025-09",
+  "target": 348500.0
+ },
+ {
+  "id": 166,
+  "branch_id": 7,
+  "month": "2025-10",
+  "target": 265000.0
+ },
+ {
+  "id": 167,
+  "branch_id": 7,
+  "month": "2025-11",
+  "target": 390300.0
+ },
+ {
+  "id": 168,
+  "branch_id": 7,
+  "month": "2025-12",
+  "target": 376200.0
+ },
+ {
+  "id": 169,
+  "branch_id": 8,
+  "month": "2024-01",
+  "target": 159800.0
+ },
+ {
+  "id": 170,
+  "branch_id": 8,
+  "month": "2024-02",
+  "target": 203100.0
+ },
+ {
+  "id": 171,
+  "branch_id": 8,
+  "month": "2024-03",
+  "target": 204300.0
+ },
+ {
+  "id": 172,
+  "branch_id": 8,
+  "month": "2024-04",
+  "target": 263800.0
+ },
+ {
+  "id": 173,
+  "branch_id": 8,
+  "month": "2024-05",
+  "target": 280700.0
+ },
+ {
+  "id": 174,
+  "branch_id": 8,
+  "month": "2024-06",
+  "target": 284100.0
+ },
+ {
+  "id": 175,
+  "branch_id": 8,
+  "month": "2024-07",
+  "target": 300100.0
+ },
+ {
+  "id": 176,
+  "branch_id": 8,
+  "month": "2024-08",
+  "target": 258100.0
+ },
+ {
+  "id": 177,
+  "branch_id": 8,
+  "month": "2024-09",
+  "target": 219100.0
+ },
+ {
+  "id": 178,
+  "branch_id": 8,
+  "month": "2024-10",
+  "target": 236300.0
+ },
+ {
+  "id": 179,
+  "branch_id": 8,
+  "month": "2024-11",
+  "target": 280000.0
+ },
+ {
+  "id": 180,
+  "branch_id": 8,
+  "month": "2024-12",
+  "target": 252700.0
+ },
+ {
+  "id": 181,
+  "branch_id": 8,
+  "month": "2025-01",
+  "target": 236700.0
+ },
+ {
+  "id": 182,
+  "branch_id": 8,
+  "month": "2025-02",
+  "target": 244100.0
+ },
+ {
+  "id": 183,
+  "branch_id": 8,
+  "month": "2025-03",
+  "target": 243400.0
+ },
+ {
+  "id": 184,
+  "branch_id": 8,
+  "month": "2025-04",
+  "target": 295000.0
+ },
+ {
+  "id": 185,
+  "branch_id": 8,
+  "month": "2025-05",
+  "target": 316000.0
+ },
+ {
+  "id": 186,
+  "branch_id": 8,
+  "month": "2025-06",
+  "target": 354400.0
+ },
+ {
+  "id": 187,
+  "branch_id": 8,
+  "month": "2025-07",
+  "target": 331500.0
+ },
+ {
+  "id": 188,
+  "branch_id": 8,
+  "month": "2025-08",
+  "target": 339800.0
+ },
+ {
+  "id": 189,
+  "branch_id": 8,
+  "month": "2025-09",
+  "target": 286700.0
+ },
+ {
+  "id": 190,
+  "branch_id": 8,
+  "month": "2025-10",
+  "target": 251200.0
+ },
+ {
+  "id": 191,
+  "branch_id": 8,
+  "month": "2025-11",
+  "target": 306300.0
+ },
+ {
+  "id": 192,
+  "branch_id": 8,
+  "month": "2025-12",
+  "target": 385500.0
+ },
+ {
+  "id": 193,
+  "branch_id": 9,
+  "month": "2024-01",
+  "target": 292900.0
+ },
+ {
+  "id": 194,
+  "branch_id": 9,
+  "month": "2024-02",
+  "target": 282900.0
+ },
+ {
+  "id": 195,
+  "branch_id": 9,
+  "month": "2024-03",
+  "target": 365800.0
+ },
+ {
+  "id": 196,
+  "branch_id": 9,
+  "month": "2024-04",
+  "target": 342900.0
+ },
+ {
+  "id": 197,
+  "branch_id": 9,
+  "month": "2024-05",
+  "target": 503100.0
+ },
+ {
+  "id": 198,
+  "branch_id": 9,
+  "month": "2024-06",
+  "target": 457900.0
+ },
+ {
+  "id": 199,
+  "branch_id": 9,
+  "month": "2024-07",
+  "target": 497100.0
+ },
+ {
+  "id": 200,
+  "branch_id": 9,
+  "month": "2024-08",
+  "target": 389700.0
+ },
+ {
+  "id": 201,
+  "branch_id": 9,
+  "month": "2024-09",
+  "target": 379500.0
+ },
+ {
+  "id": 202,
+  "branch_id": 9,
+  "month": "2024-10",
+  "target": 323300.0
+ },
+ {
+  "id": 203,
+  "branch_id": 9,
+  "month": "2024-11",
+  "target": 448800.0
+ },
+ {
+  "id": 204,
+  "branch_id": 9,
+  "month": "2024-12",
+  "target": 435700.0
+ },
+ {
+  "id": 205,
+  "branch_id": 9,
+  "month": "2025-01",
+  "target": 320800.0
+ },
+ {
+  "id": 206,
+  "branch_id": 9,
+  "month": "2025-02",
+  "target": 325700.0
+ },
+ {
+  "id": 207,
+  "branch_id": 9,
+  "month": "2025-03",
+  "target": 414300.0
+ },
+ {
+  "id": 208,
+  "branch_id": 9,
+  "month": "2025-04",
+  "target": 481900.0
+ },
+ {
+  "id": 209,
+  "branch_id": 9,
+  "month": "2025-05",
+  "target": 502300.0
+ },
+ {
+  "id": 210,
+  "branch_id": 9,
+  "month": "2025-06",
+  "target": 549600.0
+ },
+ {
+  "id": 211,
+  "branch_id": 9,
+  "month": "2025-07",
+  "target": 525300.0
+ },
+ {
+  "id": 212,
+  "branch_id": 9,
+  "month": "2025-08",
+  "target": 475000.0
+ },
+ {
+  "id": 213,
+  "branch_id": 9,
+  "month": "2025-09",
+  "target": 461500.0
+ },
+ {
+  "id": 214,
+  "branch_id": 9,
+  "month": "2025-10",
+  "target": 342500.0
+ },
+ {
+  "id": 215,
+  "branch_id": 9,
+  "month": "2025-11",
+  "target": 444000.0
+ },
+ {
+  "id": 216,
+  "branch_id": 9,
+  "month": "2025-12",
+  "target": 461400.0
+ },
+ {
+  "id": 217,
+  "branch_id": 10,
+  "month": "2024-01",
+  "target": 284500.0
+ },
+ {
+  "id": 218,
+  "branch_id": 10,
+  "month": "2024-02",
+  "target": 294300.0
+ },
+ {
+  "id": 219,
+  "branch_id": 10,
+  "month": "2024-03",
+  "target": 377900.0
+ },
+ {
+  "id": 220,
+  "branch_id": 10,
+  "month": "2024-04",
+  "target": 431100.0
+ },
+ {
+  "id": 221,
+  "branch_id": 10,
+  "month": "2024-05",
+  "target": 492100.0
+ },
+ {
+  "id": 222,
+  "branch_id": 10,
+  "month": "2024-06",
+  "target": 449400.0
+ },
+ {
+  "id": 223,
+  "branch_id": 10,
+  "month": "2024-07",
+  "target": 478100.0
+ },
+ {
+  "id": 224,
+  "branch_id": 10,
+  "month": "2024-08",
+  "target": 473800.0
+ },
+ {
+  "id": 225,
+  "branch_id": 10,
+  "month": "2024-09",
+  "target": 440000.0
+ },
+ {
+  "id": 226,
+  "branch_id": 10,
+  "month": "2024-10",
+  "target": 366200.0
+ },
+ {
+  "id": 227,
+  "branch_id": 10,
+  "month": "2024-11",
+  "target": 459900.0
+ },
+ {
+  "id": 228,
+  "branch_id": 10,
+  "month": "2024-12",
+  "target": 512900.0
+ },
+ {
+  "id": 229,
+  "branch_id": 10,
+  "month": "2025-01",
+  "target": 366900.0
+ },
+ {
+  "id": 230,
+  "branch_id": 10,
+  "month": "2025-02",
+  "target": 448700.0
+ },
+ {
+  "id": 231,
+  "branch_id": 10,
+  "month": "2025-03",
+  "target": 460500.0
+ },
+ {
+  "id": 232,
+  "branch_id": 10,
+  "month": "2025-04",
+  "target": 562900.0
+ },
+ {
+  "id": 233,
+  "branch_id": 10,
+  "month": "2025-05",
+  "target": 594400.0
+ },
+ {
+  "id": 234,
+  "branch_id": 10,
+  "month": "2025-06",
+  "target": 591100.0
+ },
+ {
+  "id": 235,
+  "branch_id": 10,
+  "month": "2025-07",
+  "target": 581600.0
+ },
+ {
+  "id": 236,
+  "branch_id": 10,
+  "month": "2025-08",
+  "target": 603100.0
+ },
+ {
+  "id": 237,
+  "branch_id": 10,
+  "month": "2025-09",
+  "target": 529400.0
+ },
+ {
+  "id": 238,
+  "branch_id": 10,
+  "month": "2025-10",
+  "target": 461600.0
+ },
+ {
+  "id": 239,
+  "branch_id": 10,
+  "month": "2025-11",
+  "target": 605600.0
+ },
+ {
+  "id": 240,
+  "branch_id": 10,
+  "month": "2025-12",
+  "target": 499500.0
+ }
+]
