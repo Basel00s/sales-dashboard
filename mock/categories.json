@@ -1,0 +1,22 @@
+[
+ {
+  "id": 1,
+  "name": "Laptops"
+ },
+ {
+  "id": 2,
+  "name": "Smartphones"
+ },
+ {
+  "id": 3,
+  "name": "Accessories"
+ },
+ {
+  "id": 4,
+  "name": "Software"
+ },
+ {
+  "id": 5,
+  "name": "Cloud Services"
+ }
+]
