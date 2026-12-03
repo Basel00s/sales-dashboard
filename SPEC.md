@@ -1,6 +1,6 @@
 # DSAI 203 Sales Dashboard: Spec and Roadmap
 
-Repo: Basel00s/sales-dashboard. Deadline: 00:00 Cairo at the start of Sunday Dec 6, 2026 (Saturday night). Last updated Tue Dec 1, 2026.
+Repo: Basel00s/sales-dashboard. Deadline: 00:00 Cairo at the start of Sunday Dec 6, 2026 (Saturday night). Last updated Thu Dec 3, 2026.
 
 ## 1. Team and ownership
 
@@ -90,6 +90,7 @@ Size: 10 branches, 5 categories, 15 products, 3,600 sales rows (10 branches x 15
 ```json
 { "id": 1, "name": "Nexora Cairo", "country": "Egypt", "region": "MEA" }
 ```
+region has 4 allowed values: Europe, MEA, Americas, APAC.
 `categories.json`
 ```json
 { "id": 1, "name": "Laptops" }
@@ -114,8 +115,8 @@ Size: 10 branches, 5 categories, 15 products, 3,600 sales rows (10 branches x 15
 CREATE TABLE branches (id INTEGER PRIMARY KEY, name TEXT NOT NULL, country TEXT NOT NULL, region TEXT NOT NULL);
 CREATE TABLE categories (id INTEGER PRIMARY KEY, name TEXT NOT NULL);
 CREATE TABLE products (id INTEGER PRIMARY KEY, name TEXT NOT NULL, category_id INTEGER NOT NULL REFERENCES categories(id), unit_price REAL NOT NULL);
-CREATE TABLE sales (id INTEGER PRIMARY KEY, branch_id INTEGER NOT NULL REFERENCES branches(id), product_id INTEGER NOT NULL REFERENCES products(id), month TEXT NOT NULL, units INTEGER NOT NULL, revenue REAL NOT NULL);
-CREATE TABLE targets (id INTEGER PRIMARY KEY, branch_id INTEGER NOT NULL REFERENCES branches(id), month TEXT NOT NULL, target REAL NOT NULL);
+CREATE TABLE sales (id INTEGER PRIMARY KEY, branch_id INTEGER NOT NULL REFERENCES branches(id), product_id INTEGER NOT NULL REFERENCES products(id), month TEXT NOT NULL, units INTEGER NOT NULL, revenue REAL NOT NULL, UNIQUE (branch_id, product_id, month));
+CREATE TABLE targets (id INTEGER PRIMARY KEY, branch_id INTEGER NOT NULL REFERENCES branches(id), month TEXT NOT NULL, target REAL NOT NULL, UNIQUE (branch_id, month));
 ```
 
 ## 5. API contract (8 endpoints)
@@ -180,7 +181,7 @@ Note for Basel: the old plan mentioned 2,880 sales rows. The new dataset has 3,6
 
 ## 7. Phase 2: growth project (after submission)
 
-1. Engineering backbone: TypeORM replaces raw better-sqlite3, migrations, DTO validation, structured logging, Docker, CI with Jest tests.
+1. Engineering backbone: TypeORM replaces raw better-sqlite3, migrations, DTO validation, structured logging, Docker, CI with Vitest tests.
 2. Auth: JWT with roles. CEO sees all branches, regional director sees only their region.
 3. Product features: Excel export, target-miss alerts, drill-down (region to branch to product), date range picker.
 4. Data science edge: sales forecasting endpoint (monthly forecast per branch), anomaly flags on unusual months.
