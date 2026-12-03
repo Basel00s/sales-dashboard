@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="er-sales" name="ER diagram">
-        <mxGraphModel dx="1613" dy="1071" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="700" math="0" shadow="0">
+        <mxGraphModel dx="1781" dy="1028" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="700" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -11,7 +11,7 @@
                     <mxGeometry height="24" width="1100" x="40" y="65" as="geometry"/>
                 </mxCell>
                 <mxCell id="categories" parent="1" style="swimlane;fontStyle=1;fontSize=14;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#fff2cc;strokeColor=#d6b656;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;" value="categories" vertex="1">
-                    <mxGeometry height="78" width="200" x="40" y="110" as="geometry"/>
+                    <mxGeometry height="78" width="200" x="380" y="500" as="geometry"/>
                 </mxCell>
                 <mxCell id="categories.id" parent="categories" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=12;;fontStyle=1" value="&lt;b&gt;PK&lt;/b&gt;&amp;nbsp;&amp;nbsp;id : INTEGER" vertex="1">
                     <mxGeometry height="26" width="200" y="26" as="geometry"/>
@@ -35,7 +35,7 @@
                     <mxGeometry height="26" width="250" y="104" as="geometry"/>
                 </mxCell>
                 <mxCell id="sales" parent="1" style="swimlane;fontStyle=1;fontSize=14;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#dae8fc;strokeColor=#6c8ebf;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;" value="sales" vertex="1">
-                    <mxGeometry height="182" width="270" x="670" y="110" as="geometry"/>
+                    <mxGeometry height="182" width="270" x="730" y="240" as="geometry"/>
                 </mxCell>
                 <mxCell id="sales.id" parent="sales" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=12;;fontStyle=1" value="&lt;b&gt;PK&lt;/b&gt;&amp;nbsp;&amp;nbsp;id : INTEGER" vertex="1">
                     <mxGeometry height="26" width="270" y="26" as="geometry"/>
@@ -71,7 +71,7 @@
                     <mxGeometry height="26" width="230" y="104" as="geometry"/>
                 </mxCell>
                 <mxCell id="targets" parent="1" style="swimlane;fontStyle=1;fontSize=14;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#f8cecc;strokeColor=#b85450;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;" value="targets" vertex="1">
-                    <mxGeometry height="130" width="260" x="1350" y="110" as="geometry"/>
+                    <mxGeometry height="130" width="260" x="980" y="470" as="geometry"/>
                 </mxCell>
                 <mxCell id="targets.id" parent="targets" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=12;;fontStyle=1" value="&lt;b&gt;PK&lt;/b&gt;&amp;nbsp;&amp;nbsp;id : INTEGER" vertex="1">
                     <mxGeometry height="26" width="260" y="26" as="geometry"/>
