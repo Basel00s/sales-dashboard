@@ -1,4 +1,4 @@
-Fake data for charts. Same shape as the real API (docs/SCHEMA_AND_API.md).
+Fake data for charts. Same shape as the real API (SPEC.md, section 5).
 filters.json            -> GET /api/filters
 kpis.json               -> GET /api/kpis
 monthly.json            -> GET /api/sales/monthly
