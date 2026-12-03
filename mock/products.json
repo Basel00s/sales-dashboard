@@ -1,92 +1,92 @@
 [
- {
-  "id": 1,
-  "name": "Nexora Book Air",
-  "category_id": 1,
-  "unit_price": 1100
- },
- {
-  "id": 2,
-  "name": "Nexora Book Pro",
-  "category_id": 1,
-  "unit_price": 1800
- },
- {
-  "id": 3,
-  "name": "Nexora Book Mini",
-  "category_id": 1,
-  "unit_price": 700
- },
- {
-  "id": 4,
-  "name": "Nexora Phone S",
-  "category_id": 2,
-  "unit_price": 650
- },
- {
-  "id": 5,
-  "name": "Nexora Phone X",
-  "category_id": 2,
-  "unit_price": 1050
- },
- {
-  "id": 6,
-  "name": "Nexora Phone Lite",
-  "category_id": 2,
-  "unit_price": 320
- },
- {
-  "id": 7,
-  "name": "Nexora Charger",
-  "category_id": 3,
-  "unit_price": 35
- },
- {
-  "id": 8,
-  "name": "Nexora Earbuds",
-  "category_id": 3,
-  "unit_price": 120
- },
- {
-  "id": 9,
-  "name": "Nexora Dock",
-  "category_id": 3,
-  "unit_price": 180
- },
- {
-  "id": 10,
-  "name": "Nexora Office Suite",
-  "category_id": 4,
-  "unit_price": 150
- },
- {
-  "id": 11,
-  "name": "Nexora Secure VPN",
-  "category_id": 4,
-  "unit_price": 60
- },
- {
-  "id": 12,
-  "name": "Nexora Analytics Pro",
-  "category_id": 4,
-  "unit_price": 400
- },
- {
-  "id": 13,
-  "name": "Nexora Cloud Storage",
-  "category_id": 5,
-  "unit_price": 25
- },
- {
-  "id": 14,
-  "name": "Nexora Cloud Compute",
-  "category_id": 5,
-  "unit_price": 300
- },
- {
-  "id": 15,
-  "name": "Nexora Cloud AI",
-  "category_id": 5,
-  "unit_price": 520
- }
+    {
+        "id": 1,
+        "name": "Nexora Book Air",
+        "category_id": 1,
+        "unit_price": 1100
+    },
+    {
+        "id": 2,
+        "name": "Nexora Book Pro",
+        "category_id": 1,
+        "unit_price": 1800
+    },
+    {
+        "id": 3,
+        "name": "Nexora Book Mini",
+        "category_id": 1,
+        "unit_price": 700
+    },
+    {
+        "id": 4,
+        "name": "Nexora Phone S",
+        "category_id": 2,
+        "unit_price": 650
+    },
+    {
+        "id": 5,
+        "name": "Nexora Phone X",
+        "category_id": 2,
+        "unit_price": 1050
+    },
+    {
+        "id": 6,
+        "name": "Nexora Phone Lite",
+        "category_id": 2,
+        "unit_price": 320
+    },
+    {
+        "id": 7,
+        "name": "Nexora Charger",
+        "category_id": 3,
+        "unit_price": 35
+    },
+    {
+        "id": 8,
+        "name": "Nexora Earbuds",
+        "category_id": 3,
+        "unit_price": 120
+    },
+    {
+        "id": 9,
+        "name": "Nexora Dock",
+        "category_id": 3,
+        "unit_price": 180
+    },
+    {
+        "id": 10,
+        "name": "Nexora Office Suite",
+        "category_id": 4,
+        "unit_price": 150
+    },
+    {
+        "id": 11,
+        "name": "Nexora Secure VPN",
+        "category_id": 4,
+        "unit_price": 60
+    },
+    {
+        "id": 12,
+        "name": "Nexora Analytics Pro",
+        "category_id": 4,
+        "unit_price": 400
+    },
+    {
+        "id": 13,
+        "name": "Nexora Cloud Storage",
+        "category_id": 5,
+        "unit_price": 25
+    },
+    {
+        "id": 14,
+        "name": "Nexora Cloud Compute",
+        "category_id": 5,
+        "unit_price": 300
+    },
+    {
+        "id": 15,
+        "name": "Nexora Cloud AI",
+        "category_id": 5,
+        "unit_price": 520
+    }
 ]
