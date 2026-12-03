@@ -15,19 +15,19 @@
         "id": 3,
         "name": "Nexora London",
         "country": "United Kingdom",
-        "region": "EMEA"
+        "region": "Europe"
     },
     {
         "id": 4,
         "name": "Nexora Berlin",
         "country": "Germany",
-        "region": "EMEA"
+        "region": "Europe"
     },
     {
         "id": 5,
         "name": "Nexora Paris",
         "country": "France",
-        "region": "EMEA"
+        "region": "Europe"
     },
     {
         "id": 6,
