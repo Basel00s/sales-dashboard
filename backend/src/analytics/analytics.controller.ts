@@ -8,6 +8,9 @@ export class AnalyticsController {
     getFilters() {
         return this.analyticsService.getFilters();
     }
-
+    @Get('kpis')
+    getKpis() {
+        return this.analyticsService.getKpis();
+    }
 
 }

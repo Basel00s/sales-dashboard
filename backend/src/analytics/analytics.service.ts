@@ -31,5 +31,42 @@ export class AnalyticsService {
             categories: this.getCategories(),
         };
     }
-    
+    getKpis() {
+        const totals = this.databaseService.db
+            .prepare(
+                `SELECT ROUND(SUM(revenue), 2) AS total_revenue,
+              SUM(units) AS total_units,
+              ROUND(SUM(revenue) * 100.0 / (SELECT SUM(target) FROM targets), 2) AS target_attainment_pct
+       FROM sales`,
+            )
+            .get() as {
+                total_revenue: number;
+                total_units: number;
+                target_attainment_pct: number;
+            };
+
+        const topBranch = this.databaseService.db
+            .prepare(
+                `SELECT b.name
+       FROM sales s JOIN branches b ON b.id = s.branch_id
+       GROUP BY b.id ORDER BY SUM(s.revenue) DESC LIMIT 1`,
+            )
+            .get() as { name: string };
+
+        const topCategory = this.databaseService.db
+            .prepare(
+                `SELECT c.name
+       FROM sales s
+       JOIN products p ON p.id = s.product_id
+       JOIN categories c ON c.id = p.category_id
+       GROUP BY c.id ORDER BY SUM(s.revenue) DESC LIMIT 1`,
+            )
+            .get() as { name: string };
+
+        return {
+            ...totals,
+            top_branch: topBranch.name,
+            top_category: topCategory.name,
+        };
+    }
 }
