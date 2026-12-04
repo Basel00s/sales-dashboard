@@ -1,3 +1,0 @@
--- Schema for sales.db
--- Write your CREATE TABLE statements here (SPEC.md section 4).
--- DatabaseService runs this file on every app start.
