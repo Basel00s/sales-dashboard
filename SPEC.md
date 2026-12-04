@@ -11,12 +11,6 @@ Repo: Basel00s/sales-dashboard. Deadline: 00:00 Cairo at the start of Sunday Dec
 
 The backend, SQLite, deploy and report sections are Basel's and stay solo-critical. The friend must be able to explain the charts at the TA discussion. Basel must be able to explain the whole system.
 
-## 2. What exists
-
-- Old repo `dsai203-sales-dashboard` was deleted. `docs/SCHEMA_AND_API.md` and the old `public/mock/` JSON are lost. This spec replaces the API contract (section 5) and the mock dataset (section 4).
-- New repo: https://github.com/Basel00s/sales-dashboard (fresh start, all code written by Basel and the friend).
-- Fresh mock dataset in `mock/` (branches, categories, products, sales, targets).
-
 ## 3. Phase 1: university submission
 
 ### Stack
@@ -61,28 +55,6 @@ Design 4, implementation + TA discussion 8, SQLite 4, documentation 4.
 - [ ] Chart 7 (optional): units vs revenue scatter or branch map
 - [ ] Filter bar: year, branches, categories (from /filters)
 - [ ] Screenshots of every chart for the report, plus notes on layout weaknesses
-
-### Schedule (Cairo time)
-| Day | Backend track (Basel) | Charts track (friend) |
-|---|---|---|
-| Tue Dec 1 | Scaffold, schema, seed from mock JSON | Scaffold, load mock JSON, KPI cards |
-| Wed Dec 2 | Endpoints 1-4 (filters, kpis, sales/monthly, sales/by-branch) | Charts 1-3 on mock data |
-| Thu Dec 3 | Endpoints 5-8, local tests, Render deploy | Charts 4-6, filter bar on mock data |
-| Fri Dec 4 | Integration day: friend switches to live API, fix mismatches together | Switch fetch URLs to live API, fix chart bugs |
-| Sat Dec 5 | Report, how_to_run.doc, TA prep, final deploy check, submit before midnight | Screenshots, layout criticisms, polish, TA prep |
-| Sun Dec 6 00:00 | Deadline | |
-
-Cut line: if Thursday slips, drop chart 7 first, then polish. Do not cut the deploy or the report.
-
-## 4. Mock data for parallel work
-
-The friend builds charts directly against the mock JSON, with no need to wait for the API. Either import the files in code, or serve the folder statically (`npx serve mock` or `python3 -m http.server`). When Basel's endpoints are live, the friend only changes the fetch base URL in `api.js`.
-
-The same JSON files seed SQLite. Table and column names match the JSON field names exactly, so nothing gets re-mapped.
-
-Theme: Nexora Global, fictional multinational electronics and cloud company. All data is fake.
-
-Size: 10 branches, 5 categories, 15 products, 3,600 sales rows (10 branches x 15 products x 24 months), 240 targets (10 branches x 24 months). Period: 2024-01 to 2025-12. Some branches are bigger (New York, Tokyo, London), sales have seasonality with a Nov/Dec peak and mild growth over time.
 
 ### Field shapes
 

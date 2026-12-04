@@ -99,3 +99,5 @@ export class DatabaseService implements OnModuleInit {
     return JSON.parse(readFileSync(filePath, 'utf8')) as T;
   }
 }
+
+export { Database };
