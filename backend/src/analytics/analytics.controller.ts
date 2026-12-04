@@ -5,7 +5,7 @@ import { AnalyticsService } from './analytics.service.js';
 export class AnalyticsController {
     constructor(private readonly analyticsService: AnalyticsService) { }
     @Get('filters')
-    async getFilters() {
+    getFilters() {
         return this.analyticsService.getFilters();
     }
 
