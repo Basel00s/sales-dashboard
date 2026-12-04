@@ -6,9 +6,9 @@ export class AnalyticsController {
     constructor(private readonly analyticsService: AnalyticsService) { }
     @Get('filters')
     async getFilters() {
-        const years = await this.analyticsService.getYears();
-        const branches = await this.analyticsService.getBranches();
-        const categories = await this.analyticsService.getCategories();
+        const years =  this.analyticsService.getYears();
+        const branches =  this.analyticsService.getBranches();
+        const categories =  this.analyticsService.getCategories();
         return { years, branches, categories };
     }
 
