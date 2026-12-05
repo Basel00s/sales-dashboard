@@ -16,20 +16,20 @@ export class SalesService {
     getByBranch() {
         return this.databaseService.db
             .prepare(
-                `SELECT b.name AS branch, ROUND(SUM(s.revenue), 2) AS revenue, SUM(s.units) AS units
+                `SELECT b.id AS branch_id, b.name AS branch, ROUND(SUM(s.revenue), 2) AS revenue, SUM(s.units) AS units
        FROM sales s JOIN branches b ON b.id = s.branch_id
-       GROUP BY b.id ORDER BY b.name`,
+          GROUP BY b.id ORDER BY SUM(s.revenue) DESC`,
             )
-            .all() as { branch: string; revenue: number; units: number }[];
+            .all() as { branch_id: number; branch: string; revenue: number; units: number }[];
     }
     getByCategory() {
         return this.databaseService.db
             .prepare(
-                `SELECT c.name AS category, ROUND(SUM(s.revenue), 2) AS revenue, SUM(s.units) AS units
+                `SELECT c.id AS category_id, c.name AS category, ROUND(SUM(s.revenue), 2) AS revenue, SUM(s.units) AS units
        FROM sales s JOIN products p ON p.id = s.product_id
        JOIN categories c ON c.id = p.category_id
-       GROUP BY c.id ORDER BY c.name`,
+          GROUP BY c.id ORDER BY SUM(s.revenue) DESC`,
             )
-            .all() as { category: string; revenue: number; units: number }[];
+            .all() as { category_id: number; category: string; revenue: number; units: number }[];
     }
 }
