@@ -36,37 +36,36 @@ export class AnalyticsService {
             .prepare(
                 `SELECT ROUND(SUM(revenue), 2) AS total_revenue,
               SUM(units) AS total_units,
+                            (SELECT ROUND(SUM(target), 2) FROM targets) AS total_target,
               ROUND(SUM(revenue) * 100.0 / (SELECT SUM(target) FROM targets), 2) AS target_attainment_pct
        FROM sales`,
             )
             .get() as {
                 total_revenue: number;
                 total_units: number;
+                total_target: number;
                 target_attainment_pct: number;
             };
-
         const topBranch = this.databaseService.db
             .prepare(
-                `SELECT b.name
+                `SELECT b.id, b.name, ROUND(SUM(s.revenue), 2) AS revenue
        FROM sales s JOIN branches b ON b.id = s.branch_id
        GROUP BY b.id ORDER BY SUM(s.revenue) DESC LIMIT 1`,
             )
-            .get() as { name: string };
-
+            .get() as { id: number; name: string; revenue: number };
         const topCategory = this.databaseService.db
             .prepare(
-                `SELECT c.name
+                `SELECT c.id, c.name, ROUND(SUM(s.revenue), 2) AS revenue
        FROM sales s
        JOIN products p ON p.id = s.product_id
        JOIN categories c ON c.id = p.category_id
        GROUP BY c.id ORDER BY SUM(s.revenue) DESC LIMIT 1`,
             )
-            .get() as { name: string };
-
+            .get() as { id: number; name: string; revenue: number };
         return {
             ...totals,
-            top_branch: topBranch.name,
-            top_category: topCategory.name,
+            top_branch: topBranch,
+            top_category: topCategory,
         };
     }
 }
