@@ -16,4 +16,8 @@ export class SalesController {
     getByCategory() {
         return this.SalesService.getByCategory();
     }
+    @Get('by-branch-category')
+    getbyBranchCategory() {
+        return this.SalesService.getbyBranchCategory();
+    }
 }

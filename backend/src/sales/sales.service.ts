@@ -32,4 +32,22 @@ export class SalesService {
             )
             .all() as { category_id: number; category: string; revenue: number; units: number }[];
     }
+    getbyBranchCategory() {
+        return this.databaseService.db
+            .prepare(
+                `SELECT b.id AS branch_id, b.name AS branch, c.id AS category_id, c.name AS category, ROUND(SUM(s.revenue), 2) AS revenue, SUM(s.units) AS units
+       FROM sales s JOIN branches b ON b.id = s.branch_id
+       JOIN products p ON p.id = s.product_id
+       JOIN categories c ON c.id = p.category_id
+          GROUP BY b.id, c.id ORDER BY b.name, c.name`,
+            )
+            .all() as {
+                branch_id: number;
+                branch: string;
+                category_id: number;
+                category: string;
+                revenue: number;
+                units: number;
+            }[];
+    }
 }
