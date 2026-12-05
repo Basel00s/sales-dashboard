@@ -8,4 +8,12 @@ export class SalesController {
     getMonthly() {
         return this.SalesService.getMonthly();
     }
+    @Get('by-branch')
+    getByBranch() {
+        return this.SalesService.getByBranch();
+    }
+    @Get('by-category')
+    getByCategory() {
+        return this.SalesService.getByCategory();
+    }
 }

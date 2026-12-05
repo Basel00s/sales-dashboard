@@ -48,7 +48,7 @@ export class AnalyticsService {
             };
         const topBranch = this.databaseService.db
             .prepare(
-                `SELECT b.id, b.name, ROUND(SUM(s.revenue), 2) AS revenue
+                `SELECT b.id, b.name, ROUND(SUM(s.r1evenue), 2) AS revenue
        FROM sales s JOIN branches b ON b.id = s.branch_id
        GROUP BY b.id ORDER BY SUM(s.revenue) DESC LIMIT 1`,
             )
