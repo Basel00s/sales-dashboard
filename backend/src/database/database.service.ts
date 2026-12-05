@@ -10,7 +10,10 @@ export class DatabaseService implements OnModuleInit {
   private readonly logger = new Logger(DatabaseService.name);
 
   constructor() {
-    this.connection = new Database(join(process.cwd(), 'sales.db'));
+    const databasePath = process.env.VERCEL
+      ? join('/tmp', 'sales.db')
+      : join(process.cwd(), 'sales.db');
+    this.connection = new Database(databasePath);
   }
 
   get db(): Database.Database {
