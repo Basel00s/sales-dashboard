@@ -1,8 +1,13 @@
 import { Injectable, OnModuleInit, Logger } from '@nestjs/common';
 import Database from 'better-sqlite3';
-import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Category,Branch,Product,Sale,Target } from './database.types.js';
+import { SCHEMA_SQL } from './schema.js';
+import categories from '../../../mock/categories.json' with { type: 'json' };
+import branches from '../../../mock/branches.json' with { type: 'json' };
+import products from '../../../mock/products.json' with { type: 'json' };
+import sales from '../../../mock/sales.json' with { type: 'json' };
+import targets from '../../../mock/targets.json' with { type: 'json' };
 
 @Injectable()
 export class DatabaseService implements OnModuleInit {
@@ -21,25 +26,11 @@ export class DatabaseService implements OnModuleInit {
   }
 
   onModuleInit(): void {
-    const schema = readFileSync(
-      join(process.cwd(), 'src', 'database', 'schema.sql'),
-      'utf8',
-    );
-    //drop the tables and fill it back with seeds  :)
-    this.connection.exec(schema); 
-    this.seed(); 
+    this.connection.exec(SCHEMA_SQL);
+    this.seed();
   }
 
   private seed(): void {
-    const categories = this.readJson<Category[]>('categories.json');
-    const branches = this.readJson<Branch[]>('branches.json');
-    const products = this.readJson<Product[]>('products.json');
-    const sales = this.readJson<Sale[]>('sales.json');
-    const targets = this.readJson<Target[]>('targets.json');
-    
-    
-//
-    
     const insertCategory = this.db.prepare(
       'INSERT INTO categories (id, name) VALUES (@id, @name)',
     );
@@ -59,19 +50,19 @@ export class DatabaseService implements OnModuleInit {
 //
     
     const insertAll = this.db.transaction(() => {
-      for (const category of categories) {
+      for (const category of categories as Category[]) {
         insertCategory.run(category);
       }
-      for (const branch of branches) {
+      for (const branch of branches as Branch[]) {
         insertBranch.run(branch);
       }
-      for (const product of products) {
+      for (const product of products as Product[]) {
         insertProduct.run(product);
       }
-      for (const sale of sales) {
+      for (const sale of sales as Sale[]) {
         insertSale.run(sale);
       }
-      for (const target of targets) {
+      for (const target of targets as Target[]) {
         insertTarget.run(target);
       }
     });
@@ -97,10 +88,6 @@ export class DatabaseService implements OnModuleInit {
     this.logger.log(`${table}: ${n} rows`);
   }
 
-  private readJson<T>(fileName: string): T {
-    const filePath = join(process.cwd(), '..', 'mock', fileName);
-    return JSON.parse(readFileSync(filePath, 'utf8')) as T;
-  }
 }
 
 export { Database };
