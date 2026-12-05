@@ -20,4 +20,10 @@ export class SalesController {
     getByBranchCategory() {
         return this.SalesService.getByBranchCategory();
     }
+    @Get('by-product')
+    getByProduct(@Query('limit') limit?: string) {
+        return this.SalesService.getByProduct(
+            limit === undefined ? 15 : Number(limit),
+        );
+    }
 }

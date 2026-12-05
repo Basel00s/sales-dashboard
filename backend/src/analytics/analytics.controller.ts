@@ -12,5 +12,8 @@ export class AnalyticsController {
     getKpis() {
         return this.analyticsService.getKpis();
     }
-
+    @Get('health')
+    getHealth() {
+        return { status: 'ok' };
+    }
 }

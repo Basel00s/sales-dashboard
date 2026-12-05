@@ -49,4 +49,25 @@ export class SalesService {
                 revenue: number;
             }[];
     }
+
+    getByProduct(limit: number) {
+        return this.databaseService.db
+            .prepare(
+                `SELECT p.id AS product_id, p.name AS product, c.name AS category,
+                        ROUND(SUM(s.revenue), 2) AS revenue, SUM(s.units) AS units
+                 FROM sales s
+                 JOIN products p ON p.id = s.product_id
+                 JOIN categories c ON c.id = p.category_id
+                 GROUP BY p.id
+                 ORDER BY SUM(s.revenue) DESC
+                 LIMIT ?`,
+            )
+            .all(limit) as {
+            product_id: number;
+            product: string;
+            category: string;
+            revenue: number;
+            units: number;
+        }[];
+    }
 }
